@@ -1,0 +1,29 @@
+{
+    "project_info": {
+        "name": "Project T YouTube Downloader",
+        "version": "2.4.1",
+        "author": "Project T",
+        "description": "Advanced Media Acquisition System"
+    },
+    "download_settings": {
+        "default_path": "~/ProjectT/Downloads",
+        "auto_create_folders": true,
+        "max_concurrent_downloads": 3,
+        "default_quality": "BALANCED",
+        "default_format": "video"
+    },
+    "ui_settings": {
+        "theme": "cyber",
+        "accent_color": "#00ff88",
+        "show_system_info": true,
+        "auto_clear_logs": false,
+        "enable_animations": true
+    },
+    "advanced_settings": {
+        "auto_install_ffmpeg": true,
+        "enable_debug_mode": false,
+        "log_level": "INFO",
+        "max_retries": 3,
+        "timeout": 30
+    }
+}
